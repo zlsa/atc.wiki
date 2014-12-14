@@ -13,25 +13,25 @@ ATC stands for Air Traffic Controllers, which is the role you take in this simul
 Although the tutorial gives a large amount of information, if you find remembering the commands too complicated, you are free to use this as a reference:
 
 ### Taxi
-_Aliases - _ taxi / wait
+_Aliases -_ taxi / wait
 
-_Information - _ This command tells the specified plane to taxi to a runway.
+_Information -_ This command tells the specified plane to taxi to a runway.
 
-_Syntax - _ (Plane) (taxi|wait) [Runway]
+_Syntax -_ (Plane) (taxi|wait) [Runway]
 
 ### Climb
-_Aliases - _ climb / descend / clear / altitude
+_Aliases -_ climb / descend / clear / altitude
 
-_Information - _ This command tells the specified plane the height (this is not an increase/decrease) it should travel to.  Note that you are able to type "5" or "12" in order to quickly type figures such as "5000" or "12000".  
+_Information -_ This command tells the specified plane the height (this is not an increase/decrease) it should travel to.  Note that you are able to type "5" or "12" in order to quickly type figures such as "5000" or "12000".  
 
-_Syntax - _ (Plane) (climb|descend|clear|altitude) (New Height)
+_Syntax -_ (Plane) (climb|descend|clear|altitude) (New Height)
 
 ### Takeoff
-_Aliases - _ takeoff
+_Aliases -_ takeoff
 
-_Information - _ This command tells the specified plane to takeoff and rise to the height specified when the climb command was typed.
+_Information -_ This command tells the specified plane to takeoff and rise to the height specified when the climb command was typed.
 
-_Syntax - _ (Plane) (takeoff)
+_Syntax -_ (Plane) (takeoff)
 
 ### To Be Completed
 
@@ -40,9 +40,8 @@ _Syntax - _ (Plane) (takeoff)
 ## GUI
 
 On the right hand side, you can see a list of planes, the information given here from left to right is:
-
-_First Line - _  (Plane Callsign) (Unknown) (Current Height)
-_Second Line - _ (Plane Type)               (Current Speed)
+_First Line -_  (Plane Callsign) (Unknown) (Current Height)
+_Second Line -_ (Plane Type)               (Current Speed)
 
 On the bottom right, you can see a number, this is your score.
 
