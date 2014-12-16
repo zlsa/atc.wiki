@@ -67,7 +67,7 @@ _Information -_ This command clears the aircraft to land on a runway. The aircra
 _Syntax -_ (Callsign) (land) (runway)
 
 ### Fix
-_Aliases -_ _none_
+_Aliases -_ track, direct
 
 _Abbreviations -_ f, d
 
