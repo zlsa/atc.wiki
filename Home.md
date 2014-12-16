@@ -15,12 +15,16 @@ Although the tutorial gives a large amount of information, if you find rememberi
 ### Taxi
 _Aliases -_ taxi / wait
 
+_Abbreviation -_ w
+
 _Information -_ This command tells the specified plane to taxi to a runway; if a runway is not included they will continue to the runway with the largest headwind.
 
 _Syntax -_ (Callsign) (taxi|wait) [Runway]
 
 ### Climb
 _Aliases -_ climb / descend / clear / altitude
+
+_Abbreviations -_ a, c, d
 
 _Information -_ This command tells the specified plane the altitude, in feet, it should travel to.  Note that you are able to type "5" or "8" in order to quickly type figures such as "5000" or "8000". Airplanes will not descend below 1000 feet (unless locked on ILS) or above 10000.
 
@@ -36,6 +40,8 @@ _Syntax -_ (Callsign) (takeoff)
 ### Heading
 _Aliases -_ turn
 
+_Abbreviations -_ t, h
+
 _Information -_ This command sets the target heading; up (north) is 0, right (east) is 90, down (south) is 180, and left (west) is 270. Of course you can use any angle in between these as well. If the heading is set before takeoff, the aircraft will turn to that heading after takeoff.
 
 If you'd like, you can force the aircraft to reach the heading by turning left or right by inserting "left" or "right" before the new heading.
@@ -45,6 +51,8 @@ _Syntax -_ (Callsign) (heading|turn) (direction, optional) (new heading, in degr
 ### Speed
 _Aliases -_ slow
 
+_Abbreviation -_ s
+
 _Information -_ This command sets the target speed; aircraft will stay within their safe speeds if you tell them to fly faster or slower than they are able to. It takes some time to increase and reduce speed.
 
 _Syntax -_ (Callsign) (speed|slow) (new speed, in knots)
@@ -52,12 +60,16 @@ _Syntax -_ (Callsign) (speed|slow) (new speed, in knots)
 ### Land
 _Aliases -_ _none_
 
+_Abbreviation -_ l
+
 _Information -_ This command clears the aircraft to land on a runway. The aircraft's strip on the right will show either "no ILS" if it's unable to capture the runway's ILS beacon; otherwise, it will show "ILS locked" and the aircraft will automatically fly down the runway centerline, descend, and land.
 
 _Syntax -_ (Callsign) (land) (runway)
 
 ### Fix
 _Aliases -_ _none_
+
+_Abbreviations -_ f, d
 
 _Information -_ This command instructs the aircraft to point itself towards a navigational fix (the triangles in the radar view). After flying over the fix, the aircraft will continue flying straight.
 
@@ -72,6 +84,8 @@ _Syntax -_ (Callsign) (abort)
 
 ### Hold
 _Aliases -_ circle
+
+_Abbreviations -_ h, c
 
 _Information -_ This command instructs the aircraft to turn in a circle until further notice. The direction must be given. To escape a hold, just set a new heading.
 
