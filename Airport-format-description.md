@@ -3,10 +3,10 @@ The airport JSON file must be in `assets/airports`; the filename should be `ICAO
 ```
 {
   "name": "Human-readable name of the airport",
-  "level": "easy, medium, or hard; this is a measurement of how 'difficult' it is to manage the volume of aircraft, the wind direction, runways, etc.",
-  "radio": "The shortened, human-readable airport name used in radio communications",
+  "level": "easy, medium, or hard",
+  "radio": "The name, used in radio communications",
   "icao", "The uppercase ICAO airport code",
-  "wind": {     // wind is only used for score; aircraft aren't visually affected by it
+  "wind": {     // wind is only used for score
     "angle": 0, // the heading, in degrees, that the wind is coming from
     "speed": 3  // the speed, in knots, of the wind
   },
