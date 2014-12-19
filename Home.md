@@ -85,8 +85,6 @@ _Syntax -_ (Callsign) (abort)
 ### Hold
 _Aliases -_ circle
 
-_Abbreviations -_ h, c
-
 _Information -_ This command instructs the aircraft to turn in a circle until further notice. The direction must be given. To escape a hold, just set a new heading.
 
 _Syntax -_ (Callsign) (hold|circle) (left|right)
