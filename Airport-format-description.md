@@ -6,6 +6,7 @@ The airport JSON file must be in `assets/airports`; the filename should be `ICAO
   "level": "easy, medium, or hard",
   "radio": "The name, used in radio communications",
   "icao", "The uppercase ICAO airport code",
+  "position", ["lat", "lon"] // the latitude/longitude of the "center" of the airport; see comments below
   "wind": {     // wind is only used for score
     "angle": 0, // the heading, in degrees, that the wind is coming from
     "speed": 3  // the speed, in knots, of the wind
@@ -17,7 +18,11 @@ The airport JSON file must be in `assets/airports`; the filename should be `ICAO
     {
       "name":        ["36", "18"],     // the name of each end of the runway
       "name_offset": [[0, 0], [0, 0]], // the offset, in km, of the runway text when drawn on the map
-      "position":    [0, 0],           // the position of the center of the runway
+      "position":    ["lat", "lon"],   // the position of the center of the runway
+      "end":         [                 // the ends of the runway
+                       ["lat", "lon"],
+                       ["lat", "lon"]
+                     ],
       "angle":       0,                // the heading of the first end of the runway ("36" in this case)
       "length":      3,                // the length of the runway, in km
       "delay":       [2, 2],           // the number of seconds it takes to taxi to the end of the runway
@@ -42,3 +47,11 @@ The airport JSON file must be in `assets/airports`; the filename should be `ICAO
   ]
 }
 ```
+
+For `lat, lon` fields, you can either use the standard `[x, y]` notation or the new `["LAT", "LON"]` notation. The latter uses this format:
+
+    ["N or S followed by a latitude", "W or E followed by a longitude", "optional altitude ending in 'ft' or 'm'"]
+where latitude and longitude are numbers that follow this format:
+    <degrees>[d|°][<minutes>m[<seconds>s]]
+
+If you use a `["lat", "lon"]` combination for any `position`, you _must_ set the `position` of the airport as well; if you use `end`, `length` and `angle` are not needed (but can be used to override `end`).
