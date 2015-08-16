@@ -38,7 +38,8 @@ The airport JSON file must be in `assets/airports`; the filename should be `ICAO
   },
   "arrivals": [ // note that all arrival positions are fuzzed a little to increase the realism
     { // this is a single arrival direction
-      "heading": 180,           // the direction, in degrees, of arriving aircraft when they spawn; these will come from the south
+      "radial": 180,            // the direction, in degrees, of arriving aircraft when they spawn; these will come from the south
+      "heading": 0,             // the direction airplanes will be pointing when they spawn; will be opposite of "radial" if omitted
       "airlines": [ ... ],      // see above
       "frequency": [3, 6],      // see above
       "altitude": [3000, 4500]  // the altitude aircraft spawn at
