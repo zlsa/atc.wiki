@@ -2,11 +2,9 @@
 
 ## Background
 
-ATC stands for Air Traffic Controllers, which is the role you take in this simulator.
+ATC stands for Air Traffic Controller, which is the role you take in this simulator.
 
 > Air traffic control (ATC) is a service provided by ground-based controllers who direct aircraft on the ground and through controlled airspace, and can provide advisory services to aircraft in non-controlled airspace. The primary purpose of ATC worldwide is to prevent collisions, organize and expedite the flow of traffic, and provide information and other support for pilots. - [Wikipedia](https://en.wikipedia.org/wiki/Air_traffic_control)
-
-***
 
 ## Commands
 
@@ -21,6 +19,15 @@ _Information -_ This command tells the specified plane to taxi to a runway; if a
 
 _Syntax -_ (Callsign) (taxi|wait) [Runway]
 
+### SID
+_Aliases -_ none
+
+_Abbreviation -_ none
+
+_Information -_ This command tells the specified plane a standard instrument departure route (SID) it should follow. Each SID is a list of fixes to be flown in sequence. Having a standardized route often helps organize departing traffic, and maintain separation from arriving aircraft.
+
+_Syntax -_ (Callsign) (sid) [SID name]
+
 ### Climb
 _Aliases -_ climb / descend / clear / altitude
 
@@ -31,7 +38,7 @@ _Information -_ This command tells the specified plane the altitude, in feet, it
 _Syntax -_ (Callsign) (climb|descend|clear|altitude) (new altitude, in feet)
 
 ### Takeoff
-_Aliases -_ takeoff
+_Aliases -_ takeoff, to
 
 _Information -_ This command tells the specified plane to takeoff and climb to the height specified when the climb command was typed.
 
@@ -67,13 +74,22 @@ _Information -_ This command clears the aircraft to land on a runway. The aircra
 _Syntax -_ (Callsign) (land) (runway)
 
 ### Fix
-_Aliases -_ track, direct
+_Aliases -_ track
 
-_Abbreviations -_ f, d
+_Abbreviations -_ f
 
-_Information -_ This command instructs the aircraft to point itself towards a navigational fix (the triangles in the radar view). After flying over the fix, the aircraft will continue flying straight.
+_Information -_ This command instructs the aircraft to point itself towards a navigational fix (the triangles in the radar view). One or more fix names can be given. After flying past the last fix, the aircraft will continue flying straight.
 
-_Syntax -_ (Callsign) (fix) (fix name)
+_Syntax -_ (Callsign) (fix) (fix names)
+
+### Direct
+_Aliases -_ dct
+
+_Abbreviations -_ none
+
+_Information -_ This command instructs the aircraft to go direct to a navigational fix, taking a shortcut. For example, if an aircraft is flying to fixes [A, B, C], issuing the command "direct B" will cause the aircraft to go to B, then C. After flying past the last fix, the aircraft will continue flying straight.
+
+_Syntax -_ (Callsign) (direct) (fix name)
 
 ### Abort
 _Aliases -_ _none_
@@ -102,4 +118,3 @@ _Second Line -_ (Plane Type)             (Current Speed)
 where HDG can be either a heading, a fix, a hold setting, or a runway identifier.
 
 On the bottom right, you can see a number; this is your score.
-
