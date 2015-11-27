@@ -91,6 +91,15 @@ _Information -_ This command instructs the aircraft to go direct to a navigation
 
 _Syntax -_ (Callsign) (direct) (fix name)
 
+### Proceed
+_Aliases -_ pr
+
+_Abbreviations -_ none
+
+_Information -_ This command adds more fixes to the aircraft's flight path. This means, if you have assigned the fixes [A, B, C], issuing the command "proceed D" will cause the aircraft to fly as assigned before, but then continue to fix D. This function can be extremely useful as you don't have to retype all the preceding fixes if you want to add one.
+
+_Syntax -_ (Callsign) (proceed) (fix name(s))
+
 ### Abort
 _Aliases -_ _none_
 
