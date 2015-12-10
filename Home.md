@@ -58,7 +58,7 @@ _Syntax -_ (Callsign) (heading|turn) (direction, optional) (new heading, in degr
 ### Speed
 _Aliases -_ slow
 
-_Abbreviation -_ s
+_Abbreviation -_ sp
 
 _Information -_ This command sets the target speed; aircraft will stay within their safe speeds if you tell them to fly faster or slower than they are able to. It takes some time to increase and reduce speed.
 
