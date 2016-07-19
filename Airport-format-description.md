@@ -17,7 +17,7 @@ airport code, such as `ksfo` or `kmsp`.
   "ctr_radius": 80,           // radius from 'position' that the airspace extends
   "ctr_ceiling": 10000,       // elevation up to which the airspace extends
   "initial_alt": 5000         // alt departures climb to if given "as-filed" clearance, but no "climb-via-sid" or altitude assignment
-  "position", ["lat", "lon"]  // the latitude/longitude of the "center" of the airport; see comments below
+  "position", ["lat", "lon", "elev"]  // the latitude/longitude of the "center" of the airport; see comments below and (opitonal) elevation of the aerodrome in feet (ft) ie. 500ft
   "rr_radius_nm": 5,          // radius of range rings, nautical miles
   "rr_center": ["lat", "lon"],// position where range rings are centered, nautical miles
   "has_terrain": true,        // true/false for if has an associated GeoJSON terrain file in assets/airports/terrain
@@ -32,9 +32,9 @@ airport code, such as `ksfo` or `kmsp`.
     {
       "name":        ["36", "18"],     // the name of each end of the runway
       "name_offset": [[0, 0], [0, 0]], // the offset, in km, of the runway text when drawn on the map
-      "end":         [                 // the ends of the runway
-                       ["lat", "lon"],
-                       ["lat", "lon"]
+      "end":         [                 // the ends of the runway with the (optional) threshold elevation in feet (ft) ie. 500ft
+                       ["lat", "lon", "elev"],
+                       ["lat", "lon", "elev"]
                      ],
       "delay":       [2, 2],           // the number of seconds it takes to taxi to the end of the runway
       "sepFromAdjacent": [2.5, 2.5],   // Distance in nautical miles that another aircraft can come while on parallel approach paths, a violation will occur at 85% of this value
